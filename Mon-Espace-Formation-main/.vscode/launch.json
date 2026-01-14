@@ -1,0 +1,11 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "BackendApplication",
+            "request": "launch",
+            "mainClass": "com.monespaceformation.backend.BackendApplication",
+            "projectName": "backend"
+        }
+    ]
+}
